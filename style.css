@@ -1,0 +1,63 @@
+.resimSlider{
+    height: 600px;
+}
+body{
+    padding-top: 50px;
+    font-family: 'Raleway', sans-serif;
+}
+.hakkimizda{
+    background-color: #f2f2ff;
+}
+.ayrac{
+    border: none;
+    border-top: 3px solid #343434;
+    max-width: 250px;
+    margin:25px auto;
+
+}
+.beyaz{
+
+    color: #343a40;
+    position: relative;
+    top:-55px;
+    padding-right: 43px;
+    font-size: 40px;
+    border: 10px solid #f2f2f2;
+    background-color: #f2f2f2;
+    border-radius: 50px;
+
+;
+    
+}
+.gr{
+ background-color: white;
+    border: 10px solid white;
+}
+
+.ekipCard > img{
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+    
+}
+.ekipCard:hover{
+   opacity: 0.8;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+   
+}
+.galery{
+    background-color: #f2f2ff;
+}
+.figure img{
+    height: 200px;
+}
+.figure:hover{
+    
+    opacity: 0.5;
+}
+.iletisim{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
